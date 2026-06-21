@@ -1,0 +1,31 @@
+Job Title: Senior Python Backend Engineer
+Location: Remote (US)
+Experience: 4+ years
+
+About the Role
+We are looking for a Senior Python Backend Engineer to join our platform team.
+You will design, build, and maintain the core APIs and services that power our product.
+
+Responsibilities
+- Design and implement scalable REST APIs and microservices using Python (FastAPI or Django)
+- Own the full lifecycle of backend services: design, implementation, testing, deployment, monitoring
+- Collaborate with frontend engineers, data scientists, and product managers
+- Optimize database queries and system performance
+- Participate in on-call rotation and incident response
+- Mentor junior engineers and contribute to technical standards
+
+Requirements
+- 4+ years of professional Python backend development experience
+- Strong proficiency in FastAPI or Django REST Framework
+- Experience with PostgreSQL and Redis
+- Proficiency with Docker and Kubernetes
+- Experience with AWS (EC2, RDS, S3, Lambda)
+- Strong understanding of REST API design, microservices, and distributed systems
+- Experience with CI/CD pipelines (GitHub Actions, Jenkins)
+- Proficiency with Git and code review practices
+
+Nice to Have
+- Experience with Apache Kafka or other message brokers
+- Contributions to open-source Python projects
+- Experience with Terraform or other IaC tools
+- AWS certifications

@@ -1,0 +1,36 @@
+Jane Smith
+jane.smith@email.com | linkedin.com/in/janesmith | github.com/janesmith
+San Francisco, CA
+
+SUMMARY
+Senior Python Backend Engineer with 8 years of experience designing and building
+high-throughput distributed systems. Passionate about clean architecture, developer
+tooling, and open-source software.
+
+EXPERIENCE
+
+Senior Backend Engineer — Stripe, San Francisco, CA (2020 – Present)
+- Designed and maintained payment processing microservices handling $2B+ in annual transactions
+- Led migration from monolith to microservices, reducing deployment time by 70%
+- Built internal Python SDK used by 200+ engineers across the organization
+- Mentored 4 junior engineers; conducted 100+ technical interviews
+
+Backend Engineer — Airbnb, San Francisco, CA (2018 – 2020)
+- Developed REST APIs for the search and discovery platform using Django REST Framework
+- Optimized PostgreSQL queries reducing p99 latency from 800ms to 120ms
+- Implemented Redis caching layer serving 50M+ daily requests
+
+Software Engineer — Dropbox, San Francisco, CA (2016 – 2018)
+- Built file synchronization backend services in Python
+- Contributed to internal CI/CD tooling using Jenkins and Docker
+
+EDUCATION
+B.Sc. Computer Science — Stanford University (2012 – 2016)
+
+SKILLS
+Python, Django, FastAPI, Flask, PostgreSQL, Redis, Docker, Kubernetes, AWS (EC2, RDS,
+Lambda, S3, SQS), Terraform, CI/CD, GitHub Actions, REST API, GraphQL, Celery,
+Apache Kafka, Microservices, System Design, Git, Linux, pytest, Agile, Scrum
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate (2022)

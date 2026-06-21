@@ -1,0 +1,29 @@
+Job Title: Data Scientist
+Location: New York, NY (Hybrid)
+Experience: 3+ years
+
+About the Role
+We are seeking a Data Scientist to join our Analytics & AI team. You will build
+machine learning models that drive product decisions and business outcomes.
+
+Responsibilities
+- Develop, train, and evaluate machine learning models for classification, regression, and ranking
+- Collaborate with engineering teams to deploy models to production
+- Design and analyze A/B experiments to measure model impact
+- Extract insights from large datasets using SQL and Python
+- Communicate findings to technical and non-technical stakeholders
+
+Requirements
+- 3+ years of experience in data science or machine learning
+- Strong proficiency in Python (Pandas, NumPy, Scikit-learn)
+- Experience with deep learning frameworks (TensorFlow or PyTorch)
+- Proficiency in SQL for data extraction and analysis
+- Experience with experiment design and A/B testing
+- Familiarity with MLflow or similar experiment tracking tools
+- Strong statistical background (probability, hypothesis testing, regression)
+
+Nice to Have
+- Experience with NLP (transformers, BERT, LLMs)
+- Experience deploying models on AWS SageMaker or GCP Vertex AI
+- Publications or contributions to ML research
+- Experience with Apache Spark for large-scale data processing

@@ -1,0 +1,66 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://resume-screening-system/schemas/scoring_config.schema.json",
+  "title": "Scoring Configuration",
+  "description": "Schema for domain-specific scoring weight configuration files used to compute candidate-job match scores.",
+  "type": "object",
+  "required": [
+    "domain",
+    "schema_version"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "The professional domain this scoring configuration applies to.",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "Version of this scoring config schema (e.g., '1.0').",
+      "pattern": "^\\d+\\.\\d+$"
+    },
+    "semantic_similarity_weight": {
+      "type": "number",
+      "description": "Weight for cosine similarity between resume and job description embeddings.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "skill_match_weight": {
+      "type": "number",
+      "description": "Weight for Jaccard similarity between candidate skills and required job skills.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "certification_match_weight": {
+      "type": "number",
+      "description": "Weight for Jaccard similarity between candidate certifications and required job certifications.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "experience_alignment_weight": {
+      "type": "number",
+      "description": "Weight for alignment between candidate years of experience and job minimum requirements.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "education_match_weight": {
+      "type": "number",
+      "description": "Weight for match between candidate education and job required education.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "tool_match_weight": {
+      "type": "number",
+      "description": "Weight for Jaccard similarity between candidate tools and required job tools.",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "publication_count_weight": {
+      "type": "number",
+      "description": "Weight for normalized candidate publication count (capped at 5 publications = 1.0).",
+      "minimum": 0.0,
+      "maximum": 1.0
+    }
+  }
+}

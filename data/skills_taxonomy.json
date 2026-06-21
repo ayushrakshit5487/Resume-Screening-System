@@ -1,0 +1,24 @@
+{
+  "skills": [
+    "Python", "JavaScript", "Java", "C++", "C#", "TypeScript", "Go", "Rust", "Kotlin", "Swift", "PHP", "Ruby", "SQL", "Bash", "HTML", "CSS",
+    "React", "Angular", "Vue", "Node.js", "Django", "Flask", "FastAPI", "Spring Boot", "Express", "Next.js",
+    "PyTorch", "TensorFlow", "Pandas", "NumPy", "Scikit-learn", "Apache Spark", "Apache Kafka", "Hadoop",
+    "PostgreSQL", "MongoDB", "Redis", "MySQL", "SQLite", "Cassandra",
+    "AWS", "GCP", "Azure", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "CI/CD", "Git", "Linux",
+    "REST API", "GraphQL", "Microservices", "System Design", "Agile", "Scrum", "Jira", "Unit Testing",
+    "Tableau", "PowerBI", "Excel", "Bloomberg Terminal", "Financial Modeling", "Corporate Finance", "Valuation",
+    "Accounting", "Financial Reporting", "Auditing", "Tax Preparation", "General Ledger", "GAAP", "IFRS", "QuickBooks", "SAP ERP",
+    "B2B Sales", "Lead Generation", "Negotiation", "Sales Forecasting", "CRM", "Salesforce",
+    "SEO", "SEM", "Content Marketing", "Social Media Marketing", "Email Marketing", "Google Analytics", "Google Ads", "HubSpot",
+    "Talent Acquisition", "Technical Recruiting", "Employee Relations", "Onboarding", "HR Policies", "Workday",
+    "Process Improvement", "Six Sigma", "Project Management", "PMP", "Supply Chain", "Logistics", "Procurement", "Inventory Control",
+    "Patient Care", "Clinical Diagnostics", "EHR", "Healthcare Administration", "HIPAA", "Nursing", "Clinical Research",
+    "Curriculum Development", "Classroom Management", "Lesson Planning", "Instructional Design", "LMS",
+    "Legal Research", "Contract Drafting", "Litigation Support", "Corporate Law", "Intellectual Property", "Westlaw",
+    "Scientific Writing", "Experimental Design", "Data Collection", "Literature Review", "SPSS", "R", "LaTeX", "MATLAB",
+    "AutoCAD", "CATIA", "SolidWorks", "ANSYS", "FEA", "HVAC", "Thermodynamics", "Fluid Mechanics",
+    "Structural Analysis", "Geotechnical", "Civil 3D", "Revit", "Construction Management",
+    "Circuit Design", "Power Systems", "Control Systems", "Schematics", "Altium Designer", "PCB Design",
+    "Embedded Systems", "FPGA", "VHDL", "Verilog", "Microcontrollers", "CAMS", "CPA", "CFA", "FRM", "SHRM", "PHR", "RN", "BLS", "JD", "MBA"
+  ]
+}

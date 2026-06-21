@@ -1,0 +1,40 @@
+Priya Patel
+priya.patel@email.com | linkedin.com/in/priyapatel | github.com/ppatel-devops
+Austin, TX
+
+SUMMARY
+Senior DevOps / Platform Engineer with 7 years of experience building and operating
+cloud-native infrastructure at scale. Expert in Kubernetes, Terraform, and CI/CD
+automation. Passionate about developer experience and reliability engineering.
+
+EXPERIENCE
+
+Staff Platform Engineer — Uber, San Francisco, CA (2021 – Present)
+- Managed Kubernetes clusters (EKS) running 500+ microservices across 3 AWS regions
+- Reduced infrastructure costs by $1.2M/year through right-sizing and spot instance adoption
+- Built self-service developer platform enabling teams to deploy in under 5 minutes
+- Implemented GitOps workflows using ArgoCD and Flux
+
+Senior DevOps Engineer — Shopify, Ottawa, Canada (2019 – 2021)
+- Designed and maintained CI/CD pipelines for 200+ repositories using Jenkins and GitHub Actions
+- Migrated on-premise workloads to AWS, reducing operational overhead by 40%
+- Implemented infrastructure-as-code using Terraform and Ansible
+
+DevOps Engineer — Twilio, San Francisco, CA (2017 – 2019)
+- Managed Docker-based deployments on AWS ECS
+- Set up monitoring and alerting using Prometheus, Grafana, and PagerDuty
+- Automated routine operational tasks using Python and Bash scripting
+
+EDUCATION
+B.Sc. Computer Engineering — University of Texas at Austin (2013 – 2017)
+
+SKILLS
+Kubernetes, Docker, Terraform, Ansible, AWS (EKS, EC2, RDS, S3, Lambda, VPC),
+GCP, Azure, Jenkins, GitHub Actions, ArgoCD, Helm, Linux, Bash, Python,
+Prometheus, Grafana, ELK Stack, CI/CD, GitOps, SRE, Incident Management,
+Infrastructure as Code, Networking, Security Hardening
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)
+AWS Certified DevOps Engineer – Professional
+HashiCorp Certified: Terraform Associate

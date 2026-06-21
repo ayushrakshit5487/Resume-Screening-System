@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "source": "synthetic-generator-v2",
+    "version": "2.0",
+    "created_at": "2026-05-28",
+    "description": "Resume-job matching dataset with 50 labeled examples across 12 job roles. Label distribution — high: 0.26, medium: 0.14, low: 0.6.",
+    "num_examples": 50,
+    "num_job_roles": 12,
+    "label_distribution": {
+      "high": 0.26,
+      "medium": 0.14,
+      "low": 0.6
+    },
+    "job_role_counts": {
+      "job-android-developer": 5,
+      "job-cloud-architect": 4,
+      "job-data-engineer": 4,
+      "job-data-scientist": 3,
+      "job-devops-engineer": 4,
+      "job-frontend-engineer": 4,
+      "job-fullstack-engineer": 4,
+      "job-ml-engineer": 4,
+      "job-product-manager": 2,
+      "job-python-backend": 11,
+      "job-qa-engineer": 3,
+      "job-security-engineer": 2
+    }
+  },
+  "examples": [
+    {
+      "resume_text": "Frontend developer with 6 years of experience. Proficient in React, JavaScript, and TypeScript. Built responsive UIs using CSS and Tailwind. Familiar with Next.js, REST API integration, and basic testing with Jest. Experience with Git, code reviews, and agile workflows.",
+      "job_role_id": "job-frontend-engineer",
+      "relevance_label": 0.73
+    },
+    {
+      "resume_text": "Senior DevOps Engineer with 1 years of experience. Expert in Kubernetes, Docker, Terraform, and Ansible. Managed CI/CD pipelines for 80+ microservices on AWS and GCP. Strong Linux administration skills. Implemented GitOps workflows with ArgoCD. Experience with Jenkins, GitHub Actions, Prometheus, Grafana, and ELK stack. Reduced deployment time by 60% through pipeline automation.",
+      "job_role_id": "job-fullstack-engineer",
+      "relevance_label": 0.19
+    },
+    {
+      "resume_text": "Senior Full Stack Engineer with 10 years of experience. Proficient in Python (FastAPI, Django), React, TypeScript, PostgreSQL, and Docker. Built and deployed SaaS products on AWS from scratch. Experience with GraphQL, Redis, Celery, and microservices architecture. Strong background in system design, database optimization, and CI/CD.",
+      "job_role_id": "job-product-manager",
+      "relevance_label": 0.35
+    },
+    {
+      "resume_text": "Senior Data Engineer with 6 years of experience building large-scale data pipelines. Proficient in Apache Spark, Kafka, Airflow, and Python. Designed ETL pipelines processing 15TB+ daily on AWS and GCP. Strong SQL skills with PostgreSQL, BigQuery, and Redshift. Experience with dbt, Delta Lake, and real-time streaming architectures.",
+      "job_role_id": "job-data-scientist",
+      "relevance_label": 0.39
+    },
+    {
+      "resume_text": "Senior ML engineer with 6 years of experience building end-to-end ML systems. Expert in PyTorch, Hugging Face Transformers, and MLflow. Designed and deployed real-time inference APIs on Kubernetes. Led model monitoring and retraining pipelines. Strong Python skills and experience with distributed training on GPU clusters.",
+      "job_role_id": "job-ml-engineer",
+      "relevance_label": 1.0
+    },
+    {
+      "resume_text": "Senior Full Stack Engineer with 2 years of experience. Proficient in Python (FastAPI, Django), React, TypeScript, PostgreSQL, and Docker. Built and deployed SaaS products on AWS from scratch. Experience with GraphQL, Redis, Celery, and microservices architecture. Strong background in system design, database optimization, and CI/CD.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.71
+    },
+    {
+      "resume_text": "HR Manager with 1 years of experience in talent acquisition, onboarding, performance management, and employee relations. Proficient in Workday, BambooHR, and LinkedIn Recruiter. No technical or software engineering background.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Experienced Python developer with 1 years specializing in backend systems. Proficient in Django REST Framework, FastAPI, Celery, Redis, and PostgreSQL. Deployed containerized services on AWS ECS and EKS. Implemented OAuth2 authentication, rate limiting, and API versioning. Strong background in agile development, code reviews, and technical documentation.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 1.0
+    },
+    {
+      "resume_text": "Senior ML engineer with 10 years of experience building end-to-end ML systems. Expert in PyTorch, Hugging Face Transformers, and MLflow. Designed and deployed real-time inference APIs on Kubernetes. Led model monitoring and retraining pipelines. Strong Python skills and experience with distributed training on GPU clusters.",
+      "job_role_id": "job-data-scientist",
+      "relevance_label": 0.76
+    },
+    {
+      "resume_text": "Frontend developer with 3 years of experience. Proficient in React, JavaScript, and TypeScript. Built responsive UIs using CSS and Tailwind. Familiar with Next.js, REST API integration, and basic testing with Jest. Experience with Git, code reviews, and agile workflows.",
+      "job_role_id": "job-fullstack-engineer",
+      "relevance_label": 0.41
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 5 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-qa-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 5 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-android-developer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "HR Manager with 1 years of experience in talent acquisition, onboarding, performance management, and employee relations. Proficient in Workday, BambooHR, and LinkedIn Recruiter. No technical or software engineering background.",
+      "job_role_id": "job-devops-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Frontend developer with 5 years of experience. Proficient in React, JavaScript, and TypeScript. Built responsive UIs using CSS and Tailwind. Familiar with Next.js, REST API integration, and basic testing with Jest. Experience with Git, code reviews, and agile workflows.",
+      "job_role_id": "job-frontend-engineer",
+      "relevance_label": 0.77
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 11 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-android-developer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Cloud Solutions Architect with 1 years of experience. Designed multi-cloud architectures on AWS, GCP, and Azure for Fortune 500 clients. Expert in Terraform, Kubernetes, Docker, and serverless architectures. Led cloud migration projects saving $2M+ annually. AWS Certified Solutions Architect Professional. Strong system design background.",
+      "job_role_id": "job-devops-engineer",
+      "relevance_label": 0.7
+    },
+    {
+      "resume_text": "QA / SDET Engineer with 5 years of experience. Proficient in Python, Selenium, pytest, and REST API testing. Built automated test suites integrated into CI/CD pipelines (Jenkins, GitHub Actions). Experience with performance testing (Locust, JMeter) and test management tools (Jira, TestRail). Strong understanding of software testing methodologies and quality processes.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.25
+    },
+    {
+      "resume_text": "HR Manager with 10 years of experience in talent acquisition, onboarding, performance management, and employee relations. Proficient in Workday, BambooHR, and LinkedIn Recruiter. No technical or software engineering background.",
+      "job_role_id": "job-cloud-architect",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Digital marketing specialist with 9 years of experience. Managed Google Ads, Facebook Ads, and SEO campaigns with $500K+ annual budgets. Proficient in HubSpot, Salesforce, Google Analytics, and content management systems. No programming or software engineering background.",
+      "job_role_id": "job-data-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Graphic designer with 2 years of experience in brand identity and UI/UX design. Expert in Adobe Photoshop, Illustrator, InDesign, and Figma. Created visual assets for 50+ brands. No cloud, infrastructure, or programming experience.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Platform engineer with 8 years of experience in cloud infrastructure. Designed and maintained Kubernetes clusters on AWS EKS and GCP GKE. Proficient in Terraform, Helm, and infrastructure-as-code best practices. Built self-service developer platforms. Strong background in security hardening, cost optimization, and SRE practices (SLOs, error budgets, incident management).",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.19
+    },
+    {
+      "resume_text": "Digital marketing specialist with 5 years of experience. Managed Google Ads, Facebook Ads, and SEO campaigns with $500K+ annual budgets. Proficient in HubSpot, Salesforce, Google Analytics, and content management systems. No programming or software engineering background.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "DevOps engineer with 2 years of experience. Managed Docker-based deployments on AWS EC2 and ECS. Set up CI/CD pipelines using Jenkins and GitHub Actions. Familiar with Terraform for infrastructure provisioning and basic Kubernetes operations. Experience with Linux server administration and shell scripting.",
+      "job_role_id": "job-qa-engineer",
+      "relevance_label": 0.28
+    },
+    {
+      "resume_text": "Graphic designer with 3 years of experience in brand identity and UI/UX design. Expert in Adobe Photoshop, Illustrator, InDesign, and Figma. Created visual assets for 50+ brands. No cloud, infrastructure, or programming experience.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 2 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-data-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Data scientist with 7 years of experience. Built classification and regression models using Scikit-learn and XGBoost. Proficient in Python, Pandas, NumPy, and SQL. Experience with Jupyter notebooks, data visualization (Matplotlib, Seaborn), and basic deep learning with TensorFlow. Familiar with AWS S3 and SageMaker.",
+      "job_role_id": "job-qa-engineer",
+      "relevance_label": 0.24
+    },
+    {
+      "resume_text": "Senior Full Stack Engineer with 2 years of experience. Proficient in Python (FastAPI, Django), React, TypeScript, PostgreSQL, and Docker. Built and deployed SaaS products on AWS from scratch. Experience with GraphQL, Redis, Celery, and microservices architecture. Strong background in system design, database optimization, and CI/CD.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.74
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 3 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-devops-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Senior Full Stack Engineer with 12 years of experience. Proficient in Python (FastAPI, Django), React, TypeScript, PostgreSQL, and Docker. Built and deployed SaaS products on AWS from scratch. Experience with GraphQL, Redis, Celery, and microservices architecture. Strong background in system design, database optimization, and CI/CD.",
+      "job_role_id": "job-fullstack-engineer",
+      "relevance_label": 1.0
+    },
+    {
+      "resume_text": "Graphic designer with 4 years of experience in brand identity and UI/UX design. Expert in Adobe Photoshop, Illustrator, InDesign, and Figma. Created visual assets for 50+ brands. No cloud, infrastructure, or programming experience.",
+      "job_role_id": "job-product-manager",
+      "relevance_label": 0.07
+    },
+    {
+      "resume_text": "Platform engineer with 9 years of experience in cloud infrastructure. Designed and maintained Kubernetes clusters on AWS EKS and GCP GKE. Proficient in Terraform, Helm, and infrastructure-as-code best practices. Built self-service developer platforms. Strong background in security hardening, cost optimization, and SRE practices (SLOs, error budgets, incident management).",
+      "job_role_id": "job-data-scientist",
+      "relevance_label": 0.06
+    },
+    {
+      "resume_text": "Data scientist with 5 years of experience. Built classification and regression models using Scikit-learn and XGBoost. Proficient in Python, Pandas, NumPy, and SQL. Experience with Jupyter notebooks, data visualization (Matplotlib, Seaborn), and basic deep learning with TensorFlow. Familiar with AWS S3 and SageMaker.",
+      "job_role_id": "job-ml-engineer",
+      "relevance_label": 0.52
+    },
+    {
+      "resume_text": "Data scientist with 8 years of industry experience. Led ML initiatives at a top-10 e-commerce company, improving recommendation CTR by 18%. Skilled in Python, Scikit-learn, XGBoost, LightGBM, TensorFlow, and PyTorch. Strong background in A/B testing, feature engineering, and model interpretability (SHAP). Experience with Spark for large-scale data processing and SQL for data extraction.",
+      "job_role_id": "job-ml-engineer",
+      "relevance_label": 0.76
+    },
+    {
+      "resume_text": "Data scientist with 10 years of industry experience. Led ML initiatives at a top-10 e-commerce company, improving recommendation CTR by 18%. Skilled in Python, Scikit-learn, XGBoost, LightGBM, TensorFlow, and PyTorch. Strong background in A/B testing, feature engineering, and model interpretability (SHAP). Experience with Spark for large-scale data processing and SQL for data extraction.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.25
+    },
+    {
+      "resume_text": "Python backend engineer with 6 years of professional experience. Built and scaled REST APIs handling 50M+ daily requests using FastAPI and PostgreSQL. Deep expertise in Docker, Kubernetes, AWS, and infrastructure-as-code with Terraform. Contributed to open-source Python libraries. Mentored junior engineers. Experienced in system design, database optimization, and distributed systems.",
+      "job_role_id": "job-android-developer",
+      "relevance_label": 0.14
+    },
+    {
+      "resume_text": "Senior Data Engineer with 3 years of experience building large-scale data pipelines. Proficient in Apache Spark, Kafka, Airflow, and Python. Designed ETL pipelines processing 15TB+ daily on AWS and GCP. Strong SQL skills with PostgreSQL, BigQuery, and Redshift. Experience with dbt, Delta Lake, and real-time streaming architectures.",
+      "job_role_id": "job-cloud-architect",
+      "relevance_label": 0.26
+    },
+    {
+      "resume_text": "Experienced Python developer with 7 years specializing in backend systems. Proficient in Django REST Framework, FastAPI, Celery, Redis, and PostgreSQL. Deployed containerized services on AWS ECS and EKS. Implemented OAuth2 authentication, rate limiting, and API versioning. Strong background in agile development, code reviews, and technical documentation.",
+      "job_role_id": "job-frontend-engineer",
+      "relevance_label": 0.17
+    },
+    {
+      "resume_text": "Full stack engineer with 7 years of experience. Proficient in Python (FastAPI), React, TypeScript, and PostgreSQL. Built and deployed web applications on AWS using Docker. Comfortable with REST APIs, GraphQL, and agile development workflows. Experience with Git, unit testing, and basic DevOps practices.",
+      "job_role_id": "job-python-backend",
+      "relevance_label": 0.51
+    },
+    {
+      "resume_text": "Security Engineer with 11 years of experience in application and cloud security. Proficient in penetration testing, vulnerability assessment, and SIEM tools (Splunk, QRadar). Strong Linux and Python scripting skills. Experience with AWS security services (GuardDuty, Security Hub, IAM). Led SOC incident response and threat hunting. Certified: OSCP, AWS Security Specialty.",
+      "job_role_id": "job-security-engineer",
+      "relevance_label": 1.0
+    },
+    {
+      "resume_text": "Senior Python Backend Engineer with 4 years of experience building high-throughput REST APIs and microservices. Expert in Python, Django, FastAPI, PostgreSQL, Redis, Docker, and Kubernetes. Led a team of 6 engineers at a Series B fintech startup. Designed event-driven architectures using Apache Kafka. Proficient in AWS (EC2, RDS, Lambda, S3) and CI/CD with GitHub Actions. Strong advocate for TDD and clean code. B.Sc. Computer Science, MIT.",
+      "job_role_id": "job-security-engineer",
+      "relevance_label": 0.22
+    },
+    {
+      "resume_text": "Senior Full Stack Engineer with 3 years of experience. Proficient in Python (FastAPI, Django), React, TypeScript, PostgreSQL, and Docker. Built and deployed SaaS products on AWS from scratch. Experience with GraphQL, Redis, Celery, and microservices architecture. Strong background in system design, database optimization, and CI/CD.",
+      "job_role_id": "job-android-developer",
+      "relevance_label": 0.23
+    },
+    {
+      "resume_text": "Cloud Solutions Architect with 1 years of experience. Designed multi-cloud architectures on AWS, GCP, and Azure for Fortune 500 clients. Expert in Terraform, Kubernetes, Docker, and serverless architectures. Led cloud migration projects saving $2M+ annually. AWS Certified Solutions Architect Professional. Strong system design background.",
+      "job_role_id": "job-devops-engineer",
+      "relevance_label": 0.71
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 3 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-cloud-architect",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Certified Public Accountant (CPA) with 9 years of experience. Expert in financial reporting, GAAP, IFRS, tax preparation, and audit compliance. Proficient in QuickBooks, SAP, and Excel. No software engineering experience.",
+      "job_role_id": "job-data-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "Senior Python Backend Engineer with 2 years of experience building high-throughput REST APIs and microservices. Expert in Python, Django, FastAPI, PostgreSQL, Redis, Docker, and Kubernetes. Led a team of 6 engineers at a Series B fintech startup. Designed event-driven architectures using Apache Kafka. Proficient in AWS (EC2, RDS, Lambda, S3) and CI/CD with GitHub Actions. Strong advocate for TDD and clean code. B.Sc. Computer Science, MIT.",
+      "job_role_id": "job-data-engineer",
+      "relevance_label": 0.41
+    },
+    {
+      "resume_text": "Senior DevOps Engineer with 9 years of experience. Expert in Kubernetes, Docker, Terraform, and Ansible. Managed CI/CD pipelines for 80+ microservices on AWS and GCP. Strong Linux administration skills. Implemented GitOps workflows with ArgoCD. Experience with Jenkins, GitHub Actions, Prometheus, Grafana, and ELK stack. Reduced deployment time by 60% through pipeline automation.",
+      "job_role_id": "job-fullstack-engineer",
+      "relevance_label": 0.16
+    },
+    {
+      "resume_text": "ML engineer with 5 years of experience. Built and deployed machine learning models using Scikit-learn and TensorFlow. Familiar with MLflow for experiment tracking and model versioning. Experience with Python, Pandas, and basic AWS services (S3, EC2). Working knowledge of Docker for containerizing ML workloads.",
+      "job_role_id": "job-ml-engineer",
+      "relevance_label": 0.71
+    },
+    {
+      "resume_text": "Digital marketing specialist with 11 years of experience. Managed Google Ads, Facebook Ads, and SEO campaigns with $500K+ annual budgets. Proficient in HubSpot, Salesforce, Google Analytics, and content management systems. No programming or software engineering background.",
+      "job_role_id": "job-frontend-engineer",
+      "relevance_label": 0.0
+    },
+    {
+      "resume_text": "DevOps engineer with 11 years of experience. Managed Docker-based deployments on AWS EC2 and ECS. Set up CI/CD pipelines using Jenkins and GitHub Actions. Familiar with Terraform for infrastructure provisioning and basic Kubernetes operations. Experience with Linux server administration and shell scripting.",
+      "job_role_id": "job-cloud-architect",
+      "relevance_label": 0.43
+    },
+    {
+      "resume_text": "Platform engineer with 10 years of experience in cloud infrastructure. Designed and maintained Kubernetes clusters on AWS EKS and GCP GKE. Proficient in Terraform, Helm, and infrastructure-as-code best practices. Built self-service developer platforms. Strong background in security hardening, cost optimization, and SRE practices (SLOs, error budgets, incident management).",
+      "job_role_id": "job-android-developer",
+      "relevance_label": 0.1
+    }
+  ]
+}

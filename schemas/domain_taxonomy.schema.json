@@ -1,0 +1,67 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Domain Taxonomy",
+  "description": "JSON Schema for validating domain taxonomy YAML files used by the Multi-Domain AI Recruitment Platform. Each taxonomy file defines the skills, certifications, tools, and keywords associated with a professional domain.",
+  "type": "object",
+  "required": [
+    "domain",
+    "schema_version",
+    "skills",
+    "keywords"
+  ],
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Unique identifier for the professional domain (e.g., 'computer_science', 'mechanical_engineering').",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "Version of this taxonomy schema (e.g., '1.0').",
+      "minLength": 1
+    },
+    "skills": {
+      "type": "array",
+      "description": "List of skills associated with this domain. At least 5 skills are required.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 5
+    },
+    "keywords": {
+      "type": "array",
+      "description": "List of keywords used for domain detection. At least 3 keywords are required.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 3
+    },
+    "certifications": {
+      "type": "array",
+      "description": "Optional list of professional certifications relevant to this domain.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tools": {
+      "type": "array",
+      "description": "Optional list of tools, software, or technologies commonly used in this domain.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "education_requirements": {
+      "type": "array",
+      "description": "Optional list of typical educational qualifications for this domain.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "additionalProperties": false
+}

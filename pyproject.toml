@@ -1,0 +1,46 @@
+[project]
+name = "resume-screening-system"
+version = "0.1.0"
+description = "AI-Powered Resume Screening System"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.22.0",
+    "pydantic>=2.0.0",
+    "pymupdf>=1.22.0",
+    "python-docx>=0.8.11",
+    "spacy>=3.5.0",
+    "sentence-transformers>=2.2.2",
+    "faiss-cpu>=1.7.4",
+    "scikit-learn>=1.2.0",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0.0",
+    "python-multipart>=0.0.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.3.0",
+    "pytest-cov>=4.1.0",
+    "hypothesis>=6.80.0",
+    "ruff>=0.0.270",
+    "mypy>=1.3.0",
+    "httpx>=0.24.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I", "N", "W", "UP", "D", "RUF"]
+ignore = ["D100", "D104"]
+
+[tool.ruff.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+ignore_missing_imports = true
+strict = true

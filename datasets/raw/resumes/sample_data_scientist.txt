@@ -1,0 +1,38 @@
+Michael Chen
+michael.chen@email.com | linkedin.com/in/michaelchen | github.com/mchen-ds
+New York, NY
+
+SUMMARY
+Data Scientist with 6 years of experience in machine learning, statistical modeling,
+and NLP. Published researcher with a track record of deploying production ML systems
+at scale. Passionate about turning data into business impact.
+
+EXPERIENCE
+
+Senior Data Scientist — Netflix, Los Gatos, CA (2021 – Present)
+- Built recommendation models improving content engagement by 14% (A/B tested)
+- Developed NLP pipeline for automated content tagging using BERT fine-tuning
+- Deployed models on AWS SageMaker serving 200M+ users
+- Established MLflow-based experiment tracking and model registry for the team
+
+Data Scientist — Goldman Sachs, New York, NY (2019 – 2021)
+- Built credit risk scoring models using XGBoost and LightGBM
+- Reduced false positive rate in fraud detection by 22% using ensemble methods
+- Collaborated with engineering teams to productionize models via REST APIs
+
+Data Analyst — Bloomberg, New York, NY (2018 – 2019)
+- Performed statistical analysis on financial time series data using Python and SQL
+- Built Tableau dashboards for executive reporting
+
+EDUCATION
+M.Sc. Statistics — Columbia University (2016 – 2018)
+B.Sc. Mathematics — University of Michigan (2012 – 2016)
+
+SKILLS
+Python, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM,
+MLflow, AWS SageMaker, SQL, PostgreSQL, Apache Spark, Jupyter, Matplotlib,
+Seaborn, SHAP, NLP, BERT, Transformers, A/B Testing, Statistics, Git, Docker
+
+PUBLICATIONS
+"Scalable NLP for Content Classification at Netflix" — RecSys 2023
+"Ensemble Methods for Credit Risk Scoring" — KDD 2021

@@ -1,0 +1,187 @@
+model:
+  backend: "huggingface"          # "spacy" | "huggingface"
+  embedding_model: "all-MiniLM-L6-v2"
+  spacy_model: "en_core_web_sm"
+  output_dir: "models/"
+
+pipeline:
+  max_file_size_mb: 10
+  skills_taxonomy_path: "data/skills_taxonomy.json"
+
+datasets:
+  training_data_path: "datasets/processed/training_data.json"
+  test_data_path:     "datasets/processed/test_data.json"
+  validation_data_path: "datasets/processed/validation_data.json"
+  raw_resumes_dir:    "datasets/raw/resumes/"
+  raw_jobs_dir:       "datasets/raw/job_descriptions/"
+
+cleaner:
+  language: "en"
+  allowlist: ["python", "sql", "aws", "docker", "kubernetes", "c++", "c#", "java", "javascript", "typescript", "react", "angular", "vue", "fastapi", "flask", "django", "pytorch", "tensorflow", "git", "bash", "linux", "gcp", "azure", "ci/cd", "rest", "graphql", "nosql", "postgres", "mysql", "redis", "mongodb", "graphql", "scikit-learn", "pandas", "numpy", "terraform", "ansible", "spark", "hadoop", "kafka"]
+
+recommender:
+  top_n: 10
+
+evaluator:
+  f1_threshold: 0.70
+  k_folds: 5
+
+storage:
+  jobs_db_path: "data/jobs.db"
+  resumes_dir: "data/resumes/"
+
+
+
+
+# ── ADD THIS ENTIRE BLOCK at the bottom of config.yaml ──────────────────────
+
+domains:
+  default: "tech"
+
+  tech:
+    embedding_model: "all-MiniLM-L6-v2"
+    scoring_weights:
+      semantic: 0.6
+      skills: 0.3
+      experience: 0.1
+    skill_taxonomy:
+      - python
+      - sql
+      - aws
+      - docker
+      - kubernetes
+      - c++
+      - c#
+      - java
+      - javascript
+      - typescript
+      - react
+      - angular
+      - vue
+      - fastapi
+      - flask
+      - django
+      - pytorch
+      - tensorflow
+      - git
+      - bash
+      - linux
+      - gcp
+      - azure
+      - ci/cd
+      - rest
+      - graphql
+      - nosql
+      - postgresql
+      - mysql
+      - redis
+      - mongodb
+      - scikit-learn
+      - pandas
+      - numpy
+      - terraform
+      - ansible
+      - spark
+      - hadoop
+      - kafka
+
+  healthcare:
+    embedding_model: "all-MiniLM-L6-v2"
+    scoring_weights:
+      semantic: 0.5
+      skills: 0.4
+      experience: 0.1
+    skill_taxonomy:
+      - ehr
+      - emr
+      - hl7
+      - fhir
+      - hipaa
+      - icd-10
+      - cpt
+      - clinical trials
+      - nursing
+      - pharmacology
+      - patient care
+      - medical coding
+      - epic
+      - meditech
+      - cerner
+      - allscripts
+      - athenahealth
+      - medical billing
+      - diagnosis
+      - triage
+      - radiology
+      - pathology
+      - surgery
+      - anesthesia
+      - oncology
+      - pediatrics
+      - cardiology
+      - neurology
+
+  finance:
+    embedding_model: "all-MiniLM-L6-v2"
+    scoring_weights:
+      semantic: 0.5
+      skills: 0.35
+      experience: 0.15
+    skill_taxonomy:
+      - cfa
+      - frm
+      - cpa
+      - aml
+      - kyc
+      - ifrs
+      - gaap
+      - basel iii
+      - risk management
+      - bloomberg
+      - equity research
+      - derivatives
+      - financial modeling
+      - excel
+      - vba
+      - sql
+      - portfolio management
+      - hedge fund
+      - private equity
+      - investment banking
+      - credit analysis
+      - fixed income
+      - quantitative analysis
+      - compliance
+      - audit
+      - taxation
+      - treasury
+      - forex
+      - trading
+
+  legal:
+    embedding_model: "all-MiniLM-L6-v2"
+    scoring_weights:
+      semantic: 0.55
+      skills: 0.35
+      experience: 0.10
+    skill_taxonomy:
+      - contract law
+      - litigation
+      - legal research
+      - westlaw
+      - lexisnexis
+      - corporate law
+      - intellectual property
+      - mergers and acquisitions
+      - compliance
+      - regulatory affairs
+      - due diligence
+      - drafting
+      - arbitration
+      - mediation
+      - tax law
+      - employment law
+      - data privacy
+      - gdpr
+      - ccpa
+      - paralegal
